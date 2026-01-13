@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#7b0b0b" />
+  <title>Zuk Media — Printing • Production • Design</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">
+        <img src="images/logo.svg" alt="Zuk Media logo" width="48" height="48">
+        <span class="brand">Zuk Media</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-controls" style="display:flex;gap:8px;align-items:center">
+        <button id="themeToggle" class="btn btn-secondary" title="Toggle theme">Theme</button>
+        <button id="printBtn" class="btn btn-secondary" title="Print view">Print</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1><span class="accent">Zuk Media</span> — Printing, Production & Design</h1>
+          <p class="lead">High-impact print and production solutions with crafted design that sells. Fast turnarounds, premium materials, and strategic creativity.</p>
+          <p class="cta-row">
+            <a class="btn btn-primary" href="#contact">Get a Quote</a>
+            <a class="btn btn-secondary" href="#portfolio">View Work</a>
+          </p>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <div class="mockup-grid">
+            <div class="card">Poster</div>
+            <div class="card">Brochure</div>
+            <div class="card">Packaging</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid services-grid">
+          <div class="service-card">
+            <h3>Printing</h3>
+            <p>Large-format, offset and digital printing on a wide variety of stocks and finishes.</p>
+          </div>
+          <div class="service-card">
+            <h3>Production</h3>
+            <p>End-to-end production: die-cutting, laminating, binding and fulfillment.</p>
+          </div>
+          <div class="service-card">
+            <h3>Design</h3>
+            <p>Branding, campaigns and packaging design that stands out on shelf and on screen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <h2>Selected Work</h2>
+        <div class="grid portfolio-grid">
+          <div class="portfolio-item"><img src="images/portfolio1.svg" alt="Packaging"/></div>
+          <div class="portfolio-item"><img src="images/portfolio2.svg" alt="Brochure"/></div>
+          <div class="portfolio-item"><img src="images/portfolio3.svg" alt="Poster"/></div>
+          <div class="portfolio-item"><img src="images/portfolio4.svg" alt="Label"/></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Let's work together</h2>
+          <p>Email: <a href="mailto:hello@zukmedia.example">hello@zukmedia.example</a></p>
+          <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+        </div>
+        <form id="contactForm" class="contact-form" action="https://formspree.io/f/yourFormIdHere" method="POST">
+          <div id="formStatus" class="form-status" aria-live="polite" style="margin-bottom:8px;color:#e9e9e9"></div>
+
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Zuk Media — All rights reserved.</small>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous">‹</button>
+    <img class="lightbox-image" src="" alt="" />
+    <button class="lightbox-next" aria-label="Next">›</button>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

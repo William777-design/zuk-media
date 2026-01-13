@@ -1,0 +1,10 @@
+/* Print-friendly styles */
+@media print {
+  :root { color-scheme: light; }
+  body{background: #fff;color:#000}
+  .site-header, .site-footer, .main-nav, .cta-row, .btn-secondary { display:none !important }
+  .container{padding:0}
+  .portfolio-item, .service-card, .contact-info { page-break-inside:avoid }
+  .hero .hero-copy h1{font-size:18pt}
+  .contact-form input,.contact-form textarea{border:1px solid #ccc;background:#fff;color:#000}
+}
